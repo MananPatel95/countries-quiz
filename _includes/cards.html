@@ -1,0 +1,5 @@
+<div class="cards">{% for quiz in site.data.quizzes %}{% unless quiz.id == page.mode %}
+<a class="card {{ quiz.id }}" href="/{{ quiz.id }}-quiz/">
+  <span class="art" aria-hidden="true">{% case quiz.id %}{% when 'country' %}<img src="/assets/world.svg" alt="">{% when 'flag' %}<img src="/assets/quiz/jp.webp" alt=""><img src="/assets/quiz/br.webp" alt="">{% else %}<img src="/assets/tower.svg" alt="">{% endcase %}</span>
+  <span><strong>{{ quiz.name }}</strong>{{ quiz.text }}</span><b aria-hidden="true">→</b>
+</a>{% endunless %}{% endfor %}</div>

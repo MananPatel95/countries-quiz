@@ -1,0 +1,36 @@
+---
+layout: default
+---
+{% assign quiz = site.data.quizzes | where: "id", page.mode | first %}
+<section class="sky">
+  <div class="wrap quiz">
+    <h1>{{ page.title | split: ' – ' | first }}</h1>
+    <p>{{ quiz.text }} Choose one of four answers for each of 10 questions.</p>
+    <section class="round" data-mode="{{ page.mode }}" data-prompt="{{ quiz.prompt }}">
+      <noscript>Enable JavaScript to play the quiz. You can still read the study guide below.</noscript>
+      <div class="label" id="progress"></div>
+      <h2 id="question" tabindex="-1"></h2>
+      <img id="clue" alt="" hidden>
+      <div class="answers"></div>
+      <p class="feedback" role="status"></p>
+      <button class="next" hidden>Next question</button>
+    </section>
+  </div>
+</section>
+<article class="wrap prose">{{ content }}
+  <h2>Review the {{ page.mode | replace: 'capitals', 'capital city' }} answers</h2>
+  <p>Open a row to check your recall before another round.</p>
+  {% for place in site.data.places %}
+    {% if page.mode == 'country' and place.outline == false %}{% continue %}{% endif %}
+    <details class="review">
+      <summary>{% if page.mode == 'capitals' %}What is the capital of {{ place.country }}?{% else %}<img loading="lazy" width="92" height="60" src="/assets/quiz/{{ place.code }}.{% if page.mode == 'flag' %}webp{% else %}svg{% endif %}" alt="{{ page.mode | capitalize }} clue {{ forloop.index }}"> Which country is this?{% endif %}</summary>
+      {{ place.capital }} is the capital of {{ place.country }}.
+    </details>
+  {% endfor %}
+  <h2>Practice all 196 countries</h2>
+  <p>Continue on iPhone or iPad with interactive maps, voice practice and daily challenges.</p>
+  {% include badge.html %}
+  <h2>Try another geography quiz</h2>
+  {% include cards.html %}
+</article>
+<script type="application/json" id="places">{{ site.data.places | jsonify }}</script>

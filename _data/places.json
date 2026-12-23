@@ -1,0 +1,122 @@
+[
+  {
+    "code": "jp",
+    "country": "Japan",
+    "capital": "Tokyo",
+    "outline": true
+  },
+  {
+    "code": "br",
+    "country": "Brazil",
+    "capital": "Brasília",
+    "outline": true
+  },
+  {
+    "code": "ca",
+    "country": "Canada",
+    "capital": "Ottawa",
+    "outline": false
+  },
+  {
+    "code": "fr",
+    "country": "France",
+    "capital": "Paris",
+    "outline": false
+  },
+  {
+    "code": "it",
+    "country": "Italy",
+    "capital": "Rome",
+    "outline": true
+  },
+  {
+    "code": "ke",
+    "country": "Kenya",
+    "capital": "Nairobi",
+    "outline": true
+  },
+  {
+    "code": "au",
+    "country": "Australia",
+    "capital": "Canberra",
+    "outline": true
+  },
+  {
+    "code": "de",
+    "country": "Germany",
+    "capital": "Berlin",
+    "outline": true
+  },
+  {
+    "code": "ar",
+    "country": "Argentina",
+    "capital": "Buenos Aires",
+    "outline": true
+  },
+  {
+    "code": "gb",
+    "country": "United Kingdom",
+    "capital": "London",
+    "outline": false
+  },
+  {
+    "code": "in",
+    "country": "India",
+    "capital": "New Delhi",
+    "outline": true
+  },
+  {
+    "code": "kr",
+    "country": "South Korea",
+    "capital": "Seoul",
+    "outline": false
+  },
+  {
+    "code": "pe",
+    "country": "Peru",
+    "capital": "Lima",
+    "outline": true
+  },
+  {
+    "code": "tr",
+    "country": "Turkey",
+    "capital": "Ankara",
+    "outline": false
+  },
+  {
+    "code": "se",
+    "country": "Sweden",
+    "capital": "Stockholm",
+    "outline": false
+  },
+  {
+    "code": "mx",
+    "country": "Mexico",
+    "capital": "Mexico City",
+    "outline": false
+  },
+  {
+    "code": "pt",
+    "country": "Portugal",
+    "capital": "Lisbon",
+    "outline": false
+  },
+  {
+    "code": "ma",
+    "country": "Morocco",
+    "capital": "Rabat",
+    "outline": false
+  },
+  {
+    "code": "nz",
+    "country": "New Zealand",
+    "capital": "Wellington",
+    "outline": false
+  },
+  {
+    "code": "eg",
+    "country": "Egypt",
+    "capital": "Cairo",
+    "outline": true
+  }
+]

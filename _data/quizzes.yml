@@ -1,0 +1,12 @@
+- id: country
+  name: Country quiz
+  prompt: Which country is this?
+  text: Recognize a country by its outline.
+- id: flag
+  name: Flag quiz
+  prompt: Which country flies this flag?
+  text: Match each flag to its country.
+- id: capitals
+  name: Capitals quiz
+  prompt: What is the capital of
+  text: Pair countries with their capital cities.

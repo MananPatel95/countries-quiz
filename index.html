@@ -1,3 +1,47 @@
 ---
 layout: default
+title: World Geography Quiz – Countries, Flags & Capitals
+description: Play free geography quizzes online or practice all 196 countries in Countries Quiz for iPhone and iPad. Try flags, capital cities, daily challenges and map games.
 ---
+<section class="sky">
+  <div class="wrap hero">
+    <div class="copy">
+      <a class="news" href="/changelog/"><b>NEW</b> Daily challenges in 3.1 <span aria-hidden="true">→</span></a>
+      <h1>How well do<br>you know<br><em>the world?</em></h1>
+      <p>Learn 196 countries, their flags and capitals with interactive maps, voice quizzes and daily challenges.</p>
+      <div class="actions">{% include badge.html %}<a href="#quizzes" class="play"><svg width="16" height="18" viewBox="0 0 16 18" aria-hidden="true"><path fill="currentColor" d="M1 2Q1 0 3 1L15 8Q16 9 15 10L3 17Q1 18 1 16Z"/></svg>Play online</a></div>
+    </div>
+    <div class="scene">
+      <img class="world" src="/assets/world.svg" alt="">
+      <svg class="flight" viewBox="0 0 600 580" fill="none" aria-hidden="true">
+        <path d="M9 369C-29 302 50 241 62 292S-33 268 74 170S497 58 532 83S644 254 538 376S456 505 518 538" stroke="#2963c7" stroke-width="2.4" stroke-dasharray="6 8" stroke-linecap="round"/>
+        <g transform="translate(478 53) rotate(-12)"><path d="M0 25 84 0 51 67 32 42 22 55 20 34Z" fill="#1854d5"/><path d="M0 25 84 0 20 34Z" fill="#599aff"/><path d="M22 55 30 36 84 0 20 34Z" fill="#fff"/><path d="M30 36 84 0 51 67Z" fill="#3075ff"/></g>
+      </svg>
+      <div class="phone"><img fetchpriority="high" src="/assets/home.webp" alt="Countries Quiz 3.1 on iPhone with New Game, Daily Quiz and Friend groups"></div>
+      {% for code in (1..3) %}{% assign flag = 'jp,br,ca' | split: ',' %}<div class="tile t{{ code }}"><img src="/assets/quiz/{{ flag[forloop.index0] }}.webp" alt=""></div>{% endfor %}
+    </div>
+  </div>
+</section>
+<section class="wrap block" id="quizzes">
+  <div class="label">Play online</div><h2>Pick a geography quiz</h2>
+  <p>10 questions per round. No download needed.</p>
+  {% include cards.html %}
+</section>
+<section id="app"><div class="wrap showcase">
+  <div class="phone"><img loading="lazy" id="screen" src="/assets/daily.webp" alt="Daily quiz question on iPhone"></div>
+  <div><div class="label">Inside the app</div><h2>Make geography a daily habit</h2>
+    <div class="features">
+      <button data-img="daily" aria-pressed="true"><strong>Daily challenges</strong>Answer one country, one flag and one capital question. Set a reminder or start from a Home Screen widget.</button>
+      <button data-img="map" aria-pressed="false"><strong>World map practice</strong>Type or say country names to fill the map, or tap the country you’re asked to find.</button>
+      <button data-img="core-speak" aria-pressed="false"><strong>Speak your answers</strong>Practice capitals aloud or type the city name. Switch to multiple choice when you need a clue.</button>
+    </div>
+    <p>Create a friend group, share your invite code and compare daily and weekly scores.</p>
+    {% include badge.html %}
+  </div>
+</div></section>
+<section class="block wrap" id="faq"><h2>Frequently asked questions</h2>
+<details><summary>Can I play Countries Quiz for free?</summary>Yes. Try a <a href="/country-quiz/">country outline quiz</a>, <a href="/flag-quiz/">flag quiz</a> or <a href="/capitals-quiz/">capitals quiz</a> in your browser. The iPhone and iPad app is free to download and includes ads.</details>
+<details><summary>How many countries are in the app?</summary>The app uses a set of 196 countries. The web quizzes use a smaller selection so you can practice in short rounds.</details>
+<details><summary>How does the daily geography quiz work?</summary>Each day brings three questions worth ten points each. Play a bonus round after the main quiz and compare results with your friend group.</details>
+<details><summary>Can I play on Android?</summary>The app is for iPhone and iPad. You can play all three <a href="#quizzes">online quizzes</a> on Android or a computer.</details>
+</section>

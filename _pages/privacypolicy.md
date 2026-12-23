@@ -1,5 +1,6 @@
 ---
 layout: page
+description: Read the Countries Quiz privacy policy, including information collection, data retention and contact details.
 title: Privacy Policy
 include_in_header: false
 ---

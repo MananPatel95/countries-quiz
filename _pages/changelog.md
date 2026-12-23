@@ -1,10 +1,21 @@
 ---
 layout: page
+description: Explore Countries Quiz 3.1, including daily geography questions, friend groups, widgets and voice practice for iPhone and iPad.
 title: What's New
 include_in_header: true
 ---
 
-# Countries of the World App - Changelog
+# What’s new in Countries Quiz
+
+## Version 3.1
+
+- Play three new geography questions each day and try the bonus round.
+- Invite friends to a private group to compare daily and weekly scores.
+- Add a country, flag or capital widget to your Home Screen and set a daily reminder.
+- Say your answers aloud in Speak mode on supported devices.
+- Play on iPad with layouts that adapt to the larger screen.
+
+[Explore the app](/#app) or [try a free quiz online](/#quizzes).
 
 ## Version 2.6 - Sep 23, 2025
 
